@@ -1,3 +1,5 @@
+## Offers
+Offers are the proposals created by members of the fund, that determine the course of the fund.
 
 | Offer Type  | Offer Description | Development Status |
 | ------------- | ------------- | ------------- |
@@ -7,3 +9,10 @@
 | finders     | A new finders fee proposal | Working |
 | mint        | A new proposal to have a second token offering | Not ready yet |
 | credit      | A proposal to raise ETH using debt methods | Not ready yet |
+
+## Tokens
+| Commands | Params | Action |
+| ------------- | ------------- | ------------- |
+| transfer | `(address [address], value [uint256])` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
+| approve | `(address [address], value [uint256])` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
+| transferFrom | `(from [address], to [address], value [uint256])`
