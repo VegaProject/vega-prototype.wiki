@@ -11,8 +11,13 @@ Offers are the proposals created by members of the fund, that determine the cour
 | credit      | A proposal to raise ETH using debt methods | Not ready yet |
 
 ## Tokens
+### Balances and transfers
 | Commands | Params | Action |
 | ------------- | ------------- | ------------- |
-| transfer | `(address [address], value [uint256])` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
-| approve | `(address [address], value [uint256])` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
-| transferFrom | `(from [address], to [address], value [uint256])`
+| `balanceOf` | `(_owner [address])` | Returns the balance of given address |
+| `transfer` | `(_to [address], _value [uint256])` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
+| `approve` | `(_spender [address], _value [uint256])` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
+| `allowance` | `(_owner [address], _value [uint256])` | Returns the allowence of a `_spender` for a given address |
+| `transferFrom` | `(_from [address], _to [address], _value [uint256])` | Trasfers tokens from another wallet or contract address that has given approval using `approve`|
+
+### Migration methods
