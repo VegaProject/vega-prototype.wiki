@@ -1,3 +1,14 @@
+# General
+General methods are found in the VegaToken contract these will be phased out in new versions, but for now here they are. 
+## General Methods
+
+### Exchange methods
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `DepositAndCreateOrder` | `liquidationId [uint]` | Deposits tokens referenced in `liquidation`, and places order on decentralized exchange, currently only on EtherDelta | |
+| `WithdrawEther` | `liquidationId [uint]` | Withdraws Ether from decentralized exchange currently only on EtherDelta | |
+
+
 # Offers Overview
 Offers are the proposals created by members of the fund, that determine the course of the fund.
 
@@ -68,8 +79,8 @@ Vega Tokens are at the core of what the Vega software can provide.
 ## Tokens Methods
 
 ### Balances and transfers
-| Method | Params | Action |
-| ------------- | ------------- | ------------- |
+| Method | Params | Action | Return
+| ------------- | ------------- | ------------- | ------------- |
 | `balanceOf` | `_owner [address]` | Returns the balance of given address |
 | `transfer` | `_to [address], _value [uint256]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
 | `approve` | `_spender [address], _value [uint256]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
@@ -77,25 +88,13 @@ Vega Tokens are at the core of what the Vega software can provide.
 | `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`|
 
 ### Migration methods
-| Method | Params | Action |
-| ------------- | ------------- | ------------- |
-| `migrateToNewContract` | `_value [uint256]` | Moves tokens to a new Vega contract. 
-
-### Reward methods
-| Method | Params | Action |
-| ------------- | ------------- | ------------- |
-| `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). |
-| `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega Tokens at the currently established reward rate |
-
-
-# General
-General methods are found in the VegaToken contract these will be phased out in new versions, but for now here they are. 
-## General Methods
-
-### Exchange methods
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
-| `DepositAndCreateOrder` | `liquidationId [uint]` | Deposits tokens referenced in `liquidation`, and places order on decentralized exchange, currently only on EtherDelta | |
-| `WithdrawEther` | `liquidationId [uint]` | Withdraws Ether from decentralized exchange currently only on EtherDelta | |
+| `migrateToNewContract` | `_value [uint256]` | Moves tokens to a new Vega contract. |  |
 
+### Reward methods
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). | |
+| `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega  Tokens at the currently established reward rate | |
 
