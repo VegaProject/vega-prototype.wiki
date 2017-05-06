@@ -1,2 +1,1 @@
-Welcome to the vega wiki!
-
+Welcome to the Vega! Please before you read on, remember this software is new and may not work out of the box. This page will give you an overview of the Vega software. For a more general overview of the larger projects goals check out the wiki repository, read the White Paper and check the website. Thanks for checking out Vega. We hope you join Vega and be a part of enabling financial freedom.
