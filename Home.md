@@ -2,5 +2,5 @@ Welcome to the Vega! Before you read on, remember this software is new and may n
 > It has math. It has its computer science. It has its cryptography. It has its economics. It has its political and social philosophy. It was this community that I was immediately drawn into." - Vitalik Buterin
 
 ### What is Vega?
-Vega is decentralized funding organization, that creates value for investors and projects all around the globe. Vega uses Ethereum smart contract technology to operate autonomously on The Internet.
+Vega is decentralized funding organization, that creates value for investors and projects all around the globe. Vega uses Ethereum smart contract technology to operate autonomously on The Internet. Vega Core is the software which enables the interaction with the organization.
 
