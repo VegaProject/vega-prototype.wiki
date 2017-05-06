@@ -47,6 +47,14 @@ Offers are the proposals created by members of the fund, that determine the cour
 | `executeRewards` | `rewardsNumber [uint], transactionBytecode [bytes]` | Executes a rewards offer. |  |
 
 
+### Quorum
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `newQuorum` | `minQuorum [uint], transactionBytecode [bytes]` | Creates a new Quorum offer. | `quorumId` |
+| `checkQuorumCode` | `quorumNumber [uint], minQuorum [uint],  transactionBytecode [bytes]` | Returns boolan that determins if a sha3 hash of the offer is true or false.  | `bool` |
+| `quorumVote` | ` fquorumNumber [uint], supportsOffer [bool]` | Returns a voteId. | `voteId` |
+| `executeQuorum` | ` fquorumNumber [uint], transactionBytecode [bytes]` | Executed a quorum offer. |  |
+
 
 
 ----------------
