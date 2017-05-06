@@ -5,8 +5,9 @@ Offers are the proposals created by members of the fund, that determine the cour
 | ------------- | ------------- | ------------- |
 | project     | An offer to the fund, to fund a project of some kind. | Working |
 | liquidation | An offer to liquidate one or more project offers  | Working |
-| reward      | Propose an offer to implement a new reward amount for offers | Working |
 | finders     | A new finders fee proposal | Working |
+| reward      | Propose an offer to implement a new reward amount for offers | Working |
+| quorum      | Propose a new needed min for a proposal to pass | Working |
 | mint        | A new proposal to have a second token offering | Not ready yet |
 | credit      | A proposal to raise ETH using debt methods | Not ready yet |
 
@@ -16,6 +17,8 @@ Offers are the proposals created by members of the fund, that determine the cour
 * Finders
 * Rewards
 * Quorum
+* Mint
+* Credit
 
 ### Project
 | Method | Params | Action | Return |
@@ -86,3 +89,9 @@ Vega Tokens are at the core of what the Vega software can provide.
 | ------------- | ------------- | ------------- |
 | `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). |
 | `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega Tokens at the currently established reward rate |
+
+### Mint methods
+TODO
+
+### Credit methods
+TODO
