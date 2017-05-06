@@ -12,15 +12,8 @@ Offers are the proposals created by members of the fund, that determine the cour
 | credit      | A proposal to raise ETH using debt methods | Not ready yet |
 
 ## Offer Methods
-* [Project](###one)
-* Liquidation
-* Finders
-* Rewards
-* Quorum
-* Mint
-* Credit
 
-### Project(###one)
+### Project
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
 | `newProject` | `beneficiary [address], etherAmount [uint], liquidateDate [uint], description [string], transactionBytecode [bytes]` | Creates a new project offer. | `offerId` |
