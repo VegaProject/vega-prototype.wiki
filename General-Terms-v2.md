@@ -63,7 +63,11 @@ Offers are the proposals created by members of the fund, that determine the cour
 | `quorumVote` | ` fquorumNumber [uint], supportsOffer [bool]` | Returns a voteId. | `voteId` |
 | `executeQuorum` | ` fquorumNumber [uint], transactionBytecode [bytes]` | Executed a quorum offer. |  |
 
+### Mint methods
+TODO
 
+### Credit methods
+TODO
 
 ----------------
 # Tokens Overview
@@ -90,8 +94,3 @@ Vega Tokens are at the core of what the Vega software can provide.
 | `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). |
 | `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega Tokens at the currently established reward rate |
 
-### Mint methods
-TODO
-
-### Credit methods
-TODO
