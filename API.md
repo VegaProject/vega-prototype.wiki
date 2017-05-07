@@ -8,6 +8,44 @@ General methods are found in the VegaToken contract these will be phased out in 
 | `DepositAndCreateOrder` | `liquidationId [uint]` | Deposits tokens referenced in `liquidation`, and places order on decentralized exchange, currently only on EtherDelta | |
 | `WithdrawEther` | `liquidationId [uint]` | Withdraws Ether from decentralized exchange currently only on EtherDelta | |
 
+----------------
+
+# Tokens Overview
+Vega Tokens are at the core of what the Vega software can provide. 
+## Tokens Methods
+
+### Balances and transfers
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `balanceOf` | `_owner [address]` | Returns the balance of given address |
+| `transfer` | `_to [address], _value [uint]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
+| `approve` | `_spender [address], _value [uint]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
+| `allowance` | `_owner [address], _value [uint]` | Returns the allowence of a `_spender` for a given address. | `uint` |
+| `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`.|
+| `offerRewardFee` | `_owner [address], _value [uint]` | Returns the current reward being charged for offer rewards paid to addresses that have forwarded a vale to the given address | `uint` |
+
+### Vote Forwarding
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `forward` | `_proxy [address], _value [uint]` | Forwards token weight to a proxy address. This function can be used for both forwarding and revoking voting weight. | bool |
+| `managed` | `_proxy [address]` | Returns the amount of forwarded tokens under the given addresses control. | `uint` |
+
+
+
+
+### Migration methods
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `migrateToNewContract`| _value [uint] | Migrates tokens to new contract | |
+
+
+### Reward methods
+| Method | Params | Action | Return |
+| ------------- | ------------- | ------------- | ------------- |
+| `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). | |
+| `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega  Tokens at the currently established reward rate | |
+
+----------------
 
 # Offers Overview
 Offers are the proposals created by members of the fund, that determine the course of the fund.
@@ -78,29 +116,3 @@ TODO
 TODO
 
 ----------------
-# Tokens Overview
-Vega Tokens are at the core of what the Vega software can provide. 
-## Tokens Methods
-
-### Balances and transfers
-| Method | Params | Action | Return
-| ------------- | ------------- | ------------- | ------------- |
-| `balanceOf` | `_owner [address]` | Returns the balance of given address |
-| `transfer` | `_to [address], _value [uint256]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
-| `approve` | `_spender [address], _value [uint256]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
-| `allowance` | `_owner [address], _value [uint256]` | Returns the allowence of a `_spender` for a given address |
-| `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`|
-
-TODO add functions that approve just voting control, and revoke functions that can take this ability away.
-
-### Migration methods
-| Method | Params | Action | Return |
-| ------------- | ------------- | ------------- | ------------- |
-| `migrateToNewContract` | `_value [uint256]` | Moves tokens to a new Vega contract. |  |
-
-### Reward methods
-| Method | Params | Action | Return |
-| ------------- | ------------- | ------------- | ------------- |
-| `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). | |
-| `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega  Tokens at the currently established reward rate | |
-
