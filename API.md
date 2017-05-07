@@ -87,6 +87,8 @@ Vega Tokens are at the core of what the Vega software can provide.
 | `allowance` | `_owner [address], _value [uint256]` | Returns the allowence of a `_spender` for a given address |
 | `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`|
 
+TODO add functions that approve just voting control, and revoke functions that can take this ability away.
+
 ### Migration methods
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
