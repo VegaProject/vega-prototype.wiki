@@ -10,7 +10,7 @@
 | ------------- | ------------- | ------------- |
 | project     | An offer to the fund, to fund a project of some kind. | ✓ |
 | liquidation | An offer to liquidate one or more project offers  | ✓ |
-| finders     | A new finders fee proposal | Working |
+| finders     | A new finders fee proposal | ✓ |
 | reward      | Propose an offer to implement a new reward amount for offers | ✓ |
 | quorum      | Propose a new needed min for a proposal to pass | ✓ |
 | mint        | A new proposal to have a second token offering | x |
