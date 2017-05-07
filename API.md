@@ -52,14 +52,14 @@ Offers are the proposals created by members of the fund, that determine the cour
 
 | Offer Type  | Offer Description | Development Status |
 | ------------- | ------------- | ------------- |
-| project     | An offer to the fund, to fund a project of some kind. | Working |
-| liquidation | An offer to liquidate one or more project offers  | Working |
+| project     | An offer to the fund, to fund a project of some kind. | ✓ |
+| liquidation | An offer to liquidate one or more project offers  | ✓ |
 | finders     | A new finders fee proposal | Working |
-| reward      | Propose an offer to implement a new reward amount for offers | Working |
-| quorum      | Propose a new needed min for a proposal to pass | Working |
-| mint        | A new proposal to have a second token offering | Not ready yet |
-| credit      | A proposal to raise ETH using debt methods | Not ready yet |
-| Distribution | An offer to distribute fund holdings to token holders | Not ready yet |
+| reward      | Propose an offer to implement a new reward amount for offers | ✓ |
+| quorum      | Propose a new needed min for a proposal to pass | ✓ |
+| mint        | A new proposal to have a second token offering | x |
+| credit      | A proposal to raise ETH using debt methods | x |
+| Distribution | An offer to distribute fund holdings to token holders | x |
 
 ## Offer Methods
 
