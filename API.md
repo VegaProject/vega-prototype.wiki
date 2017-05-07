@@ -18,10 +18,10 @@ Vega Tokens are at the core of what the Vega software can provide.
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
 | `balanceOf` | `_owner [address]` | Returns the balance of given address | `uint` |
-| `transfer` | `_to [address], _value [uint]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
-| `approve` | `_spender [address], _value [uint]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
+| `transfer` | `_to [address], _value [uint]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. | `bool` |
+| `approve` | `_spender [address], _value [uint]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. | `bool` |
 | `allowance` | `_owner [address], _value [uint]` | Returns the allowence of a `_spender` for a given address. | `uint` |
-| `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`.|
+| `transferFrom` | `_from [address], _to [address], _value [uint256]` | Trasfers tokens from another wallet or contract address that has given approval using `approve`.| `bool` |
 | `offerRewardFee` | `_owner [address], _value [uint]` | Returns the current reward being charged for offer rewards paid to addresses that have forwarded a vale to the given address | `uint` |
 
 ### Vote Forwarding
