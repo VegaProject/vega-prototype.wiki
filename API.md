@@ -74,6 +74,9 @@ TODO
 ### Credit methods
 TODO
 
+### Distribution methods
+TODO
+
 ----------------
 # Tokens Overview
 Vega Tokens are at the core of what the Vega software can provide. 
