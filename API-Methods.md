@@ -6,7 +6,7 @@
      - [Vote Forwarding](#vote-forwarding)
      - [Migrations](#migrations)
      - [Reward Collection](#reward-collection)
-  - [Offers](#offer-methods)
+  - [Offer Methods](#offer-methods)
      - [Project](#project)
      - [Liquidation](#liquidation)
      - [Rewards](#rewards)
@@ -44,7 +44,7 @@
 | `forward` | `_proxy [address], _value [uint]` | Forwards token weight to a proxy address. This function can be used for both forwarding and revoking voting weight. | `bool` |
 | `managed` | `_proxy [address]` | Returns the amount of forwarded tokens under the given addresses control. | `uint` |
 
-### Migration methods
+### Migration
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
 | `migrateToNewContract`| _value [uint] | Migrates tokens to new contract | |
@@ -99,13 +99,13 @@
 | `quorumVote` | ` fquorumNumber [uint], supportsOffer [bool]` | Returns a voteId. | `voteId` |
 | `executeQuorum` | ` fquorumNumber [uint], transactionBytecode [bytes]` | Executed a quorum offer. |  |
 
-### Mint methods
+### Mint
 TODO
 
-### Credit methods
+### Credit
 TODO
 
-### Distribution methods
+### Distribution
 TODO
 
 ----------------
