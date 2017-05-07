@@ -17,7 +17,7 @@ Vega Tokens are at the core of what the Vega software can provide.
 ### Balances and transfers
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
-| `balanceOf` | `_owner [address]` | Returns the balance of given address |
+| `balanceOf` | `_owner [address]` | Returns the balance of given address | `uint` |
 | `transfer` | `_to [address], _value [uint]` | Transfers Vega Tokens to a valid Ethereum wallet or contract address. |
 | `approve` | `_spender [address], _value [uint]` | Approves another Ethereum wallet or contract address to use functions of the Vega token on behalf of the owner. |
 | `allowance` | `_owner [address], _value [uint]` | Returns the allowence of a `_spender` for a given address. | `uint` |
