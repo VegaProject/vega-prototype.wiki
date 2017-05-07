@@ -21,6 +21,7 @@ Offers are the proposals created by members of the fund, that determine the cour
 | quorum      | Propose a new needed min for a proposal to pass | Working |
 | mint        | A new proposal to have a second token offering | Not ready yet |
 | credit      | A proposal to raise ETH using debt methods | Not ready yet |
+| Distribution | An offer to distribute fund holdings to token holders | Not ready yet |
 
 ## Offer Methods
 
