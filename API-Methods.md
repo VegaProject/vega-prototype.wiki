@@ -1,3 +1,21 @@
+## Table of Contents
+  - [General Methods](#general-methods)
+     - [Exchange](#exchange-methods)
+  - [Token Methods](#token-methods)
+     - [Balances & Transfers](#balances-and-transfers)
+     - [Vote Forwarding](#vote-forwarding)
+     - [Migrations](#migrations)
+     - [Reward Collection](#reward-collection)
+  - [Offers](#offer-methods)
+     - [Project](#project)
+     - [Liquidation](#liquidation)
+     - [Rewards](#rewards)
+     - [Finders](#finders)
+     - [Quorum](#quorum)
+     - [Mint](#mint)
+     - [Credit](#credit)
+     - [Distribution](#distribution)
+
 ## General Methods
 
 ### Exchange methods
@@ -31,7 +49,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | `migrateToNewContract`| _value [uint] | Migrates tokens to new contract | |
 
-### Reward methods
+### Reward Collection
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
 | `rewardFinder` | `proposalID [uint256]` | Rewards the finder of a proposal (now called an "offer"). | |
