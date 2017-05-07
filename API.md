@@ -1,5 +1,3 @@
-# General
-General methods are found in the VegaToken contract these will be phased out in new versions, but for now here they are. 
 ## General Methods
 
 ### Exchange methods
@@ -10,8 +8,6 @@ General methods are found in the VegaToken contract these will be phased out in 
 
 ----------------
 
-# Tokens Overview
-Vega Tokens are at the core of what the Vega software can provide. 
 ## Tokens Methods
 
 ### Balances and transfers
@@ -27,17 +23,13 @@ Vega Tokens are at the core of what the Vega software can provide.
 ### Vote Forwarding
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
-| `forward` | `_proxy [address], _value [uint]` | Forwards token weight to a proxy address. This function can be used for both forwarding and revoking voting weight. | bool |
+| `forward` | `_proxy [address], _value [uint]` | Forwards token weight to a proxy address. This function can be used for both forwarding and revoking voting weight. | `bool` |
 | `managed` | `_proxy [address]` | Returns the amount of forwarded tokens under the given addresses control. | `uint` |
-
-
-
 
 ### Migration methods
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
 | `migrateToNewContract`| _value [uint] | Migrates tokens to new contract | |
-
 
 ### Reward methods
 | Method | Params | Action | Return |
@@ -46,20 +38,6 @@ Vega Tokens are at the core of what the Vega software can provide.
 | `claimPointReward` | `claim [uint256]` | Calls getPoints from the Club contract, and converts to Vega  Tokens at the currently established reward rate | |
 
 ----------------
-
-# Offers Overview
-Offers are the proposals created by members of the fund, that determine the course of the fund.
-
-| Offer Type  | Offer Description | Development Status |
-| ------------- | ------------- | ------------- |
-| project     | An offer to the fund, to fund a project of some kind. | ✓ |
-| liquidation | An offer to liquidate one or more project offers  | ✓ |
-| finders     | A new finders fee proposal | Working |
-| reward      | Propose an offer to implement a new reward amount for offers | ✓ |
-| quorum      | Propose a new needed min for a proposal to pass | ✓ |
-| mint        | A new proposal to have a second token offering | x |
-| credit      | A proposal to raise ETH using debt methods | x |
-| Distribution | An offer to distribute fund holdings to token holders | x |
 
 ## Offer Methods
 
@@ -79,7 +57,6 @@ Offers are the proposals created by members of the fund, that determine the cour
 | `liquidationVote` | `liquidationNumber [uint], supportsOffer [bool]` | Returns a `voteID`. This is how a Vega member would vote for an offer. | `voteId` |
 | `executeLiquidation` | `liquidationNumber [uint], transactionBytecode [bytes]` | Executes a liquidation offer. |  |
 
-
 ### Finders Fee
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
@@ -88,7 +65,6 @@ Offers are the proposals created by members of the fund, that determine the cour
 | `findersVote` | `findersNumber [uint], supportsOffer [bool]` | Returns a `voteID`. This is how a Vega member would vote for an offer. | `voteId` |
 | `executeFinders` | `findersNumber [uint], transactionBytecode [bytes]` | Executes a finders offer. |  |
 
-
 ### Rewards
 | Method | Params | Action | Return |
 | ------------- | ------------- | ------------- | ------------- |
@@ -96,7 +72,6 @@ Offers are the proposals created by members of the fund, that determine the cour
 | `checkRewardsCode` | `rewardsNumber [uint], rewardRate [uint], transactionBytecode [bytes]` | Returns boolan that determins if a sha3 hash of the offer is true or false. | `bool` |
 | `rewardsVote` | `rewardsNumber [uint], supportsOffer [bool]` | Returns a `voteID`. This is how a Vega member would vote for an offer. | `voteId` |
 | `executeRewards` | `rewardsNumber [uint], transactionBytecode [bytes]` | Executes a rewards offer. |  |
-
 
 ### Quorum
 | Method | Params | Action | Return |
